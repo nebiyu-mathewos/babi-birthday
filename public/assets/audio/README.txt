@@ -1,0 +1,1 @@
+happy-birthday.wav is the cheerful local birthday instrumental used by the music player. It plays locally and needs no network connection. Replace it with another audio file and update the filename in src/App.jsx if desired.

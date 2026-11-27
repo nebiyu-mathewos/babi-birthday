@@ -1,0 +1,7 @@
+import { motion } from 'framer-motion'
+import confetti from 'canvas-confetti'
+import { useEffect } from 'react'
+export default function BirthdayReveal({ config }) {
+  useEffect(() => { const end = Date.now() + 1800; (function frame(){ confetti({ particleCount: 4, spread: 68, startVelocity: 27, origin: { x: Math.random(), y: .62 }, colors: ['#f3d48b', '#fff2c6', '#b69ad3', '#e8a8ad'], scalar: .9 }); if (Date.now() < end) requestAnimationFrame(frame) })() }, [])
+  return <section className="hero section" id="celebrate"><div className="hero-orbit orbit-one"/><div className="hero-orbit orbit-two"/><motion.span className="hero-kicker" initial={{ opacity: 0, y: 15 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: .3 }}>TODAY, THE STARS ARE CELEBRATING YOU</motion.span><motion.h1 initial={{ opacity: 0, y: 28, scale: .96 }} animate={{ opacity: 1, y: 0, scale: 1 }} transition={{ delay: .55, duration: .9, ease: [.2,.8,.2,1] }}>HAPPY BIRTHDAY,<br/><em>{config.recipientName}!</em></motion.h1><motion.p className="hero-subtitle" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.25 }}>{config.birthdayMessage}</motion.p><motion.a className="scroll-cue" href="#photo" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.7 }}>A little more magic <span>↓</span></motion.a><div className="balloon balloon-a">♡</div><div className="balloon balloon-b">✦</div><div className="balloon balloon-c">♡</div></section>
+}

@@ -1,0 +1,1 @@
+Replace portrait-placeholder.svg with the recipient's photo, or edit photo.filename in src/data/birthdayConfig.js. Keep the image in this folder. The current SVG is an original decorative placeholder.
